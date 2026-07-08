@@ -1,0 +1,6 @@
+{
+  "name": "Verde",
+  "description": "Landing page de ventas de plátano verde fresco seleccionado de Ecuador. Con entrega a domicilio, garantía total y compra directa con David Ganchozo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

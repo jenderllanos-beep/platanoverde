@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+  
+  --color-brand-dark: #064e3b;      /* Elegant Deep Forest Green */
+  --color-brand-accent: #10b981;    /* Vibrant Emerald */
+  --color-brand-accent-hover: #34d399; /* Menthe */
+  --color-brand-light: #f9fafb;     /* Editorial off-white */
+  --color-brand-gray: #f3f4f6;      /* Contrast gray */
+  --color-brand-text: #1a1a1a;      /* Rich dark charcoal */
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f9fafb;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #1a1a1a;
+}
+
+/* Custom scrollbar matching the Editorial Forest Green & Emerald aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #064e3b;
+}
+::-webkit-scrollbar-thumb {
+  background: #10b981;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #34d399;
+}
